@@ -1,10 +1,7 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.0.1"
-# Rails 8.0 passes quirks_mode: to JSON.generate, which json 3 rejects ("unknown keyword: quirks_mode"),
-# so `render json:` raises. Stay on json 2 until the app is on Rails 8.1.
-gem "json", "~> 2.19"
+gem "rails", "~> 8.1.0"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
@@ -62,7 +59,7 @@ group :development do
 end
 
 group :test do
-  # Rails 8.0 does not support Minitest 6 (railties' test runner breaks, and minitest/mock was removed)
+  # Rails 8.1 still does not support Minitest 6 (railties' test runner breaks, and minitest/mock was removed)
   gem "minitest", "~> 5.25"
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "capybara"
