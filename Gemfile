@@ -4,7 +4,7 @@ source "https://rubygems.org"
 gem "rails", "~> 8.0.1"
 # Rails 8.0 passes quirks_mode: to JSON.generate, which json 3 rejects ("unknown keyword: quirks_mode"),
 # so `render json:` raises. Stay on json 2 until the app is on Rails 8.1.
-gem "json", "~> 2.10"
+gem "json", "~> 2.19"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
